@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    direction: rtl;
+    background: #f1f5f9;
+}
+
+/* الهيدر */
+.header {
+    background: linear-gradient(135deg,#059669,#0d9488);
+    color: white;
+    padding: 20px;
+    font-size: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* زرار */
+.btn {
+    background: white;
+    color: #059669;
+    padding: 10px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* الكتب */
+.books {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px;
+    justify-content: center;
+}
+
+/* كارت الكتاب */
+.book-card {
+    width: 230px;
+    background: white;
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* حركة عند المرور */
+.book-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* صورة */
+.book-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* اسم الكتاب */
+.book-card h3 {
+    margin: 10px 0 5px;
+}
+
+/* المؤلف */
+.book-card p {
+    color: #555;
+    margin: 5px 0;
+}
+
+/* السعر */
+.book-card span {
+    display: block;
+    margin: 10px 0;
+    font-weight: bold;
+    color: #059669;
+}
+
+/* زرار */
+button {
+    background: #059669;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #047857;
+}
+
+/* الفورم (تسجيل / دخول) */
+form {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    margin: 80px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* العنوان */
+h2 {
+    text-align: center;
+}
